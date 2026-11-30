@@ -94,23 +94,46 @@ python3 step5_compare.py
 
 Screenshots:
 
-Screenshot 1 — GPU & CUDA Check (step0_check.py): screenshots/shot_01_check.png
+Screenshot 1 
 
-Screenshot 2 — Shared Module & Dataset Init (lab_common.py): screenshots/shot_02_common.png
 
-Screenshot 3 — FP32 Baseline Training (step2_fp32.py): screenshots/shot_03_fp32.png
+<img width="1599" height="899" alt="WhatsApp Image 2026-11-30 at 19 57 46 (1)" src="https://github.com/user-attachments/assets/ce4c30c1-122b-4bfb-8716-d8f8d1a54b11" />
 
-Screenshot 4 — Autocast Precision Output (step3_see_autocast.py): screenshots/shot_04_autocast.png
+Screenshot 2 
 
-Screenshot 5 — AMP Training Run (step3_amp.py): screenshots/shot_05_amp.png
 
-Screenshot 6 — Batch Sweep Initial Batches (step4_batch_sweep.py): screenshots/shot_06_sweep_1.png
+<img width="1599" height="899" alt="WhatsApp Image 2026-11-30 at 19 57 47 (1)" src="https://github.com/user-attachments/assets/73fa0b05-366b-4efb-ab62-8671189da3b9" />
 
-Screenshot 7 — Batch Sweep Remaining Batches (step4_batch_sweep.py): screenshots/shot_07_sweep_2.png
+Screenshot 3
 
-Screenshot 8 — Comparison Summary Output (step5_compare.py): screenshots/shot_08_compare.png
 
-Screenshot 9 — GPU Utilization / Memory Monitor: screenshots/shot_09_gpu_monitor.png
+<img width="1303" height="803" alt="WhatsApp Image 2026-11-30 at 19 57 47 (2)" src="https://github.com/user-attachments/assets/2cfe27bf-71ed-45e7-8415-85e2fb03638a" />
+
+Screenshot 4
+
+
+<img width="1599" height="899" alt="WhatsApp Image 2026-11-30 at 19 57 46" src="https://github.com/user-attachments/assets/46b74279-05fc-49b3-9791-7cb7a7f7db1b" />
+
+Screenshot 5
+
+
+<img width="1599" height="899" alt="WhatsApp Image 2026-11-30 at 19 57 45" src="https://github.com/user-attachments/assets/a9523ca8-8737-4f0d-9e43-a6e92f368ef7" />
+
+Screenshot 6 
+
+
+<img width="1599" height="899" alt="WhatsApp Image 2026-11-30 at 19 57 45 (3)" src="https://github.com/user-attachments/assets/fd0f6850-8ea5-44a6-9ff5-cd2a1ff0ebad" />
+
+Screenshot 7
+
+
+<img width="1600" height="899" alt="WhatsApp Image 2026-11-30 at 19 57 45 (2)" src="https://github.com/user-attachments/assets/86082282-5c8d-47c8-9bf8-ef34c65c1f61" />
+
+Screenshot 8
+
+
+<img width="1599" height="899" alt="WhatsApp Image 2026-11-30 at 19 57 45 (1)" src="https://github.com/user-attachments/assets/8129eca1-5a2d-4551-944b-cb9f2e536333" />
+
 
 ---
 
