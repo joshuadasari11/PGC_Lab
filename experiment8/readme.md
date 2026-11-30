@@ -198,3 +198,6 @@ All tested batch sizes up to 256 completed within the 24.0 GB VRAM limit with **
 - **Lower VRAM footprint:** AMP cuts peak GPU memory by **41% to 66%** across batch sizes 32–128 by keeping `torch.float32` master weights while running eligible forward operations in `torch.float16`.
 - **Accuracy preservation:** Across all tested batch sizes, AMP matches or exceeds FP32 test accuracy (97.70%–98.60% vs. 95.84%–98.28%), aided by `GradScaler` dynamic loss scaling.
 
+## Conclusion
+
+This benchmark confirms that **Automatic Mixed Precision (`torch.autocast` + `GradScaler`)** significantly improves training throughput and memory efficiency on Ada Lovelace Tensor Core hardware (`NVIDIA RTX 4500 Ada`, SM `8.9`) without sacrificing model accuracy. While very small mini-batches (`batch_size = 32`) incur minor precision-casting and kernel-launch overhead (`0.81x`), scaling up to `batch_size = 128` and `256` unlocks substantial Tensor Core acceleration (`2.02x` to `2.33x` speedup) alongside up to `66%` lower peak VRAM allocation. Across every tested configuration, dynamic loss scaling preserved numerical stability and yielded equal or slightly higher test accuracy (`97.70%–98.60%`) than full `FP32` training (`95.84%–98.28%`), making AMP with moderate-to-large batch sizes the optimal default for GPU-accelerated deep learning workflows.
