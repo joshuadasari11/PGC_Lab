@@ -134,6 +134,12 @@ Screenshot 8
 
 <img width="1599" height="899" alt="WhatsApp Image 2026-11-30 at 19 57 45 (1)" src="https://github.com/user-attachments/assets/8129eca1-5a2d-4551-944b-cb9f2e536333" />
 
+Screenshot 9
+
+
+<img width="570" height="257" alt="Screenshot 2026-11-30 234952" src="https://github.com/user-attachments/assets/d9d855d5-f7e3-49fa-b4ed-ac26cc1f36ec" />
+
+
 
 ---
 
